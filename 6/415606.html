@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>yaya的網站</title>
+    <h1><div style="text-align: center;">
+<span style="color:#c2a7a2">鉤織小站</span></div></h1>
+    <style type="text/css">
+body{
+background-color: #f7f3e0;}
+</style>
+</head>
+<!--選單-->
+<body>
+ <h1>
+  <div style="text-align: center;">
+   <nav>
+    <ul id="menu">
+
+<!-- 工具主選單 -->
+        <li>
+               <a href="#" style="font-size:25px; color:#a7837d; text-decoration: none; background-color: #f0e6b6; padding: 7px 16px; margin: 0 40px">毛線工具 ▼</a>
+
+            <ul>
+                <li><a href="1.jpg" style="font-size:20px ; color: #a7837d; padding: 10px 20px; " >棒針、鉤針 ▼</a></li></span>
+                <li><a href="2.jpg" style="font-size:20px ; color: #a7837d;" >常用工具 ▼</a></li></span>
+            </ul>
+        </li>
+        <li>
+               <a href="#" style="font-size:25px; color:#a7837d; text-decoration: none; background-color: #f0e6b6; padding: 7px 16px; margin: 0 40px">毛線種類 ▼</a>
+            <ul>
+                <li><a href="3.jpg" style="font-size:20px ; color: #a7837d; padding: 10px 20px; " >★～★★★★★★ ▼</a></li></span>
+        </ul>
+        </li>
+        </ul>
+   </nav>
+  </div>
+</h1>
+<!--首頁-->
+  <div style="text-align: center;">
+    <img src="4.png" style="width: 1300px;">
+  </div>
+<style>
+/*平時隱藏*/
+    nav ul li ul{
+        display: none;
+    }
+/*樣式*/    
+    nav ul li:hover > ul {
+        display: inline-block;
+        list-style: none;
+        background-color: #f0e6b6;/*底框*/
+    }
+/*按鈕並排置中*/
+#menu{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+h1 a{
+    display: inline-block;
+    line-height: 1.2;
+}
+/*去黑點*/
+nav ul,nav ul li,nav ul li ul {
+    list-style-type:none;
+    padding: 0;
+    margin: 0;
+}
+
+/*平時隱藏，定位在正下方*/
+nav ul li{position: relative;}
+nav ul li ul{
+    position: absolute;
+    top: 100%;
+    left: 16%;
+    white-space: nowrap;
+    text-align: center;
+}
+</style>
+</body>
+</html>
